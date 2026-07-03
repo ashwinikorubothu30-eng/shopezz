@@ -1,6 +1,6 @@
 # ShopEZ - MERN E-Commerce Application
 
-ShopEZ is a full-stack online shopping platform built with the MERN stack (MongoDB, Express.js, React.js, Node.js). Users can browse products, manage their cart, place orders, and admins can manage products, orders, and users.
+ShopEZ is a MERN-based E-Commerce platform that enables users to browse products, manage carts, place orders, and allows administrators to manage products, users, and orders.
 
 ## Tech Stack
 
