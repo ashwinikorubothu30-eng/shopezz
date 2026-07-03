@@ -1,3 +1,11 @@
+## 🎥 Project Demo Video
+
+Watch the complete project demonstration here:
+
+**Google Drive:**  
+https://drive.google.com/drive/u/0/folders/1Uc7plS5UGsMJFpNltH06U-_dIzN0rYq_
+
+
 # ShopEZ - MERN E-Commerce Application
 
 ShopEZ is a MERN-based E-Commerce platform that enables users to browse products, manage carts, place orders, and allows administrators to manage products, users, and orders.
