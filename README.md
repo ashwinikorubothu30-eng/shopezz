@@ -1,5 +1,8 @@
 
-# demo video
+## 🎥 Project Demo Video
+
+Watch the complete project demonstration here:
+
 https://drive.google.com/file/d/1v7xCX7Ymcc8PMj9CcITnNnA4zSOpPtib/view?usp=sharing
 
 # ShopEZ - MERN E-Commerce Application
